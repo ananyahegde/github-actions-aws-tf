@@ -34,7 +34,7 @@ jobs:
       - name: Add Plan Comment
         uses: actions/github-script@v6
         with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.WORKFLOW_TOKEN }}
           script: |
             const output = `#### Terraform Plan Output
             \`\`\`
